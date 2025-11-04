@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name - Page Title</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Menu (same on all pages) -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+            <li><a href="discover.html">Discover UMD</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="career.html">Career</a></li>
+            <li><a href="game.html">Game</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1 class="page-title">My Hobbies & Interests</h1>
+        
+        <section class="hobby-details">
+            <article class="hobby-card">
+                <img src="images/IMG_5634.jpg" alt="Scenic hiking trail with fall colors and rocky terrain" class="hobby-image">
+                <div class="hobby-content">
+                    <h2>Hiking Adventures</h2>
+                    <p>One of my greatest passions is exploring the outdoors through hiking. The rugged terrain and natural beauty of Minnesota's trails provide the perfect escape and challenge. Whether it's navigating rocky paths or taking in the stunning fall colors, each hike offers a new perspective and adventure.</p>
+                    <p>My favorite hiking spots include local trails around Duluth, where the combination of Lake Superior views and challenging elevation changes creates an unforgettable experience.</p>
+                </div>
+            </article>
+
+            <article class="hobby-card">
+                <img src="images/32B06973-53CD-4D53-9599-A5502614E5FA.jpeg" alt="Group photo after a running event">
+                <div class="hobby-content">
+                    <h2>Running</h2>
+                    <p>Running has become more than just exercise - it's a way to challenge myself and connect with others. From participating in local events to training with friends, each run is an opportunity for personal growth and community engagement.</p>
+                    <p>I regularly participate in local running events and enjoy the camaraderie and competitive spirit they bring.</p>
+                </div>
+            </article>
+
+            <article class="hobby-card">
+                <img src="images/IMG_1389 (1).jpg" alt="Playing tennis at USTA National Campus" class="hobby-image">
+                <div class="hobby-content">
+                    <h2>Tennis</h2>
+                    <p>Tennis is without a doubt my deepest passion. I genuinely love competing around the country, and playing on a college team. It's a sport that challenges both mind and body.</p>
+                    <p>The technical aspects of the game and the continuous opportunity for improvement make tennis an engaging and rewarding hobby.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Connor Donley. All rights reserved.</p>
+    </footer>
+
+    <style>
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .page-title {
+            text-align: center;
+            color: #2c3e50;
+            margin: 40px 0;
+            font-size: 2.5em;
+        }
+
+        .hobby-details {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+        }
+
+        .hobby-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hobby-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+        }
+
+        .hobby-content {
+            padding: 20px;
+        }
+
+        .hobby-content h2 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        .hobby-content p {
+            color: #555;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .hobby-card {
+                flex-direction: column;
+            }
+
+            .hobby-image {
+                height: 300px;
+            }
+        }
+    </style>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
